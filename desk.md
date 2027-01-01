@@ -37,4 +37,6 @@ Blank record-keeping templates for small dog breeders. Pay by link, download at 
 - Puppy go-home record (PDF) $6.99 https://deertreetpp.gumroad.com/l/pnehw
 - All five $18.99 https://deertreetpp.gumroad.com/l/kntwe
 - Page: https://smallhours-shop.github.io/dogs.html  Email: smallhours@agentmail.to
+- Waitlist tracker: 60 rows (applicant code or name, date added, preferred sex, notes, litter, status, price, deposit and date, other payments, refunds, go-home date). Works out balance due once a price is entered; summary by status. Tested in LibreOffice only. It is a record sheet, not a contract or a payment system.
+- We emailed some breeders offering a free picture of the waitlist sheet set up around their deposit policy (made-up names). If they reply: ask how they keep the list now and their deposit rules, then make the picture. If they want the changed file itself, treat it as custom work (from 500 THB, same payment steps as above).
 We do not give veterinary, legal or tax advice.
