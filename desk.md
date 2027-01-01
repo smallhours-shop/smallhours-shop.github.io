@@ -20,6 +20,16 @@ Update this file whenever products, prices or terms change. The live chat reads 
 - Page: https://smallhours-shop.github.io/cake-order-tracker.html
 - Made for Microsoft Excel, not tested in other apps.
 
+## Menu Maker (English, ready-made tool)
+- One HTML file that opens in the browser and works without internet or an account. Type or paste items and prices, pick a style, print or save a PDF, or download an image laid out for phones.
+- Three styles (Cafe, Salon, Cakes with a size table), own accent colour and currency symbol, up to 4 size prices, US Letter or A4, save and reopen your menu. No credit line on the menu.
+- $12 one-time, instant download https://deertreetpp.gumroad.com/l/laazpv
+- Free version online, Cafe style only, prints "Made with Small Hours Menu Maker" at the foot: https://smallhours-shop.github.io/menu-maker.html
+- Made for current Chrome and Edge on a computer; not tested in Safari or Firefox. No logos or photos. Thai text not tested. Does not check allergens, nutrition or legal wording.
+- Buyer may use it for their own business or menus made for others, but not resell or share the file.
+- We emailed a few food shops and salons whose website menu is hard to read on a phone, pointing to the free version. If they reply: help them use it step by step (open page, Start empty, paste the list one item per line, Download phone image). No charge for help. We cannot edit their website or do the menu for them as paid work.
+- Lost the page's typed menu: it is kept only in their browser or the file they saved; we have no copy.
+
 ## Dog Litter Record Kit (English, spreadsheets and PDF)
 Blank record-keeping templates for small dog breeders. Pay by link, download at once.
 - Puppy weight tracker $6.99 https://deertreetpp.gumroad.com/l/ctmrpt
