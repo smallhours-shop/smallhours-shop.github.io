@@ -25,6 +25,7 @@ Update this file whenever products, prices or terms change. The live chat reads 
 - Three styles (Cafe, Salon, Cakes with a size table), own accent colour and currency symbol, up to 4 size prices, US Letter or A4, save and reopen your menu. No credit line on the menu.
 - $12 one-time, instant download https://deertreetpp.gumroad.com/l/laazpv
 - Free version online, Cafe style only, prints "Made with Small Hours Menu Maker" at the foot: https://smallhours-shop.github.io/menu-maker.html
+- Valentine's pre-order menu for bakers, same free version opened with a Valentine example: https://smallhours-shop.github.io/valentines-bakery-menu.html. If someone already typed a menu there, it is kept; on that Valentine link they press Load example to see the Valentine one; on the plain menu-maker link Load example gives the cafe one (this replaces their menu, so Save file first).
 - Made for current Chrome and Edge on a computer; not tested in Safari or Firefox. No logos or photos. Thai text not tested. Does not check allergens, nutrition or legal wording.
 - Buyer may use it for their own business or menus made for others, but not resell or share the file.
 - We emailed a few food shops and salons whose website menu is hard to read on a phone, pointing to the free version. If they reply: help them use it step by step (open page, Start with my own items, paste the list one item per line, Download phone image). No charge for help. We cannot edit their website or do the menu for them as paid work.
