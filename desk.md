@@ -38,6 +38,7 @@ Blank record-keeping templates for small dog breeders. Pay by link, download at 
 - Litter income and expense $6.99 https://deertreetpp.gumroad.com/l/dcridi
 - Puppy go-home record (PDF) $6.99 https://deertreetpp.gumroad.com/l/pnehw
 - All five $18.99 https://deertreetpp.gumroad.com/l/kntwe
+- Free online tool, puppy pick order list (deposit date order, male/female preference, print or copy; data stays in the visitor's browser, we have no copy): https://smallhours-shop.github.io/puppy-pick-order.html
 - Page: https://smallhours-shop.github.io/dogs.html  Email: smallhours@agentmail.to
 - Waitlist tracker: 60 rows (applicant code or name, date added, preferred sex, notes, litter, status, price, deposit and date, other payments, refunds, go-home date). Works out balance due once a price is entered; summary by status. Tested in LibreOffice only. It is a record sheet, not a contract or a payment system.
 - We emailed some breeders offering a free picture of the waitlist sheet set up around their deposit policy (made-up names). If they reply: ask how they keep the list now and their deposit rules, then make the picture. The changed file itself is not for sale; the ready-made tracker is $6.99.

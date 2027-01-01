@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Puppy Pick Order List: free tool for dog breeders, by deposit date</title>
+<meta name="description" content="Free puppy pick order tool for breeders. Enter deposit dates and male or female preference, see who picks next and who may need to wait for the next litter. Print or copy the list. No sign-up.">
+<link rel="canonical" href="https://smallhours-shop.github.io/puppy-pick-order.html">
+<meta property="og:title" content="Puppy Pick Order List, free for breeders">
+<meta property="og:description" content="Deposit dates and preferences in, pick order out. Print it or copy it.">
+<meta property="og:url" content="https://smallhours-shop.github.io/puppy-pick-order.html">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f7f4ec;color:#1d2b2a;font:17px/1.55 system-ui,sans-serif}
+main{max-width:920px;margin:0 auto;padding:36px 18px 64px}
+h1{font-size:32px;line-height:1.2;margin:0 0 10px} h2{color:#1f6f6d;margin:36px 0 10px}
+a{color:#1f6f6d}
+button,.btn{font:inherit;font-weight:700;background:#1f6f6d;color:#fff;border:0;border-radius:10px;padding:10px 18px;text-decoration:none;display:inline-block;cursor:pointer}
+button.quiet{background:#fff;color:#1f6f6d;border:1px solid #1f6f6d}
+:focus-visible{outline:3px solid #c8641e;outline-offset:2px}
+input,select{font:inherit;width:100%;min-height:42px;padding:6px 8px;border:1px solid #8ba09c;border-radius:8px;background:#fff;color:inherit;min-width:0}
+input[type=checkbox]{width:20px;min-height:20px;height:20px;vertical-align:middle;margin-right:6px}
+.counts{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.person{display:grid;grid-template-columns:2fr 1.3fr 1.1fr 1.6fr auto;gap:10px;align-items:end;padding:12px 0;border-bottom:1px solid #d6d0bf}
+label{display:block;font-size:14px}
+.tools{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0;align-items:center}
+table{width:100%;border-collapse:collapse;background:#fff}
+th,td{text-align:left;padding:9px 10px;border-bottom:1px solid #d6d0bf;vertical-align:top}
+td:nth-child(2){overflow-wrap:anywhere}
+th{font-size:14px}
+tr.next{background:#fbe8c8}
+#next{font-size:21px;font-weight:700;margin:8px 0 14px}
+.box{background:#fff;border-radius:12px;padding:18px 20px;margin-top:36px}
+.note{font-size:15px;color:#46585a}
+#sheet h2{margin-top:36px}
+@media(max-width:700px){.counts{grid-template-columns:1fr 1fr}.person{grid-template-columns:1fr 1fr}.person label:first-child{grid-column:1/-1}th,td{padding:8px 5px;font-size:15px}}
+@page{margin:15mm}
+@media print{body{background:#fff;font-size:12pt}main{max-width:none;padding:0}main>*:not(#sheet),#sheet .tools{display:none}tr{break-inside:avoid}tr.next{background:none;font-weight:700}}
+</style>
+</head>
+<body>
+<main>
+<h1>Puppy pick order list</h1>
+<p>Enter your deposits and how many puppies were born. The tool puts families in order of deposit date, tells you who picks next, and shows who may have to wait for another litter. Free, no sign-up. What you type stays in this browser.</p>
+<h2>Your litter</h2>
+<div class="counts">
+<label>Males born<input id="m" type="number" min="0" max="20" inputmode="numeric"></label>
+<label>Females born<input id="f" type="number" min="0" max="20" inputmode="numeric"></label>
+<label>Males you are keeping<input id="km" type="number" min="0" max="20" inputmode="numeric"></label>
+<label>Females you are keeping<input id="kf" type="number" min="0" max="20" inputmode="numeric"></label>
+</div>
+<h2>Families with a deposit</h2>
+<div id="people"></div>
+<div class="tools"><button type="button" id="add">Add a family</button><button type="button" class="quiet" id="empty">Start empty</button><button type="button" class="quiet" id="example">Load example</button></div>
+<p class="note">Same deposit date? The family higher on this page picks first. Families with no date go last.</p>
+<section id="sheet">
+<h2>Pick order</h2>
+<div id="next" role="status"></div>
+<table><thead><tr><th>Pick</th><th>Family</th><th>Deposit</th><th>Wants</th><th>A puppy from this litter?</th></tr></thead><tbody id="out"></tbody></table>
+<div class="tools"><button type="button" id="print">Print / Save as PDF</button><button type="button" class="quiet" id="copy">Copy as text</button><label><input type="checkbox" id="ini">Initials only</label><span id="msg" role="status"></span></div>
+</section>
+<div class="box">
+<h2 style="margin-top:0">Need to track the money too?</h2>
+<p>This page only handles the order. The Puppy Waitlist and Deposit Tracker is a spreadsheet for applicants, deposits and balance due. $6.99, one-time, .xlsx download. Tested in LibreOffice Calc only, so the layout may differ in Excel or Google Sheets.</p>
+<a class="btn" href="https://deertreetpp.gumroad.com/l/xpywdt">See the tracker on Gumroad</a>
+<p class="note"><a href="/dogs.html">Other record sheets for breeders</a></p>
+</div>
+<h2>How the order is worked out</h2>
+<ul>
+<li><b>Yes</b> means a puppy of the sex they want is left whatever the families ahead choose.</li>
+<li><b>Depends</b> means it comes down to what the families ahead pick, usually because someone ahead will take either sex.</li>
+<li><b>Not this litter</b> means no puppy of the sex they want will be left at their turn, unless a family ahead passes.</li>
+<li>On pick day, set each family to "Picked a male", "Picked a female" or "Passed" and the rest of the list updates.</li>
+</ul>
+<p>Breeders set their own rules. Yours may put co-owners, show homes or returning families first, so check the list against your own deposit terms before you share it.</p>
+<p>Questions? <a href="/chat.html">Chat with us</a> or email <a href="mailto:smallhours@agentmail.to">smallhours@agentmail.to</a></p>
+</main>
+<script>
+'use strict';
+const $ = id => document.getElementById(id), KEY = 'smallhours-pick-order';
+const EXAMPLE = { m: 3, f: 2, km: 0, kf: 0, people: [
+  { name: 'Example: Rivera', date: '2026-10-04', want: 'f', done: '' }, { name: 'Example: Okafor', date: '2026-10-11', want: 'e', done: '' },
+  { name: 'Example: Lindqvist', date: '2026-11-02', want: 'm', done: '' }, { name: 'Example: Tanaka', date: '2026-11-15', want: 'm', done: '' },
+  { name: 'Example: Moreau', date: '2026-12-01', want: 'm', done: '' }, { name: 'Example: Haddad', date: '2026-12-09', want: 'f', done: '' }] };
+const WANT = { m: 'Male', f: 'Female', e: 'Either' }, DONE = { '': 'Not picked yet', m: 'Picked a male', f: 'Picked a female', p: 'Passed' };
+const copyOf = x => JSON.parse(JSON.stringify(x));
+const num = v => Math.min(20, Math.max(0, Math.floor(Number(v)) || 0));
+const person = p => ({ name: String(p && p.name || '').slice(0, 60), date: /^\d{4}-\d\d-\d\d$/.test(p && p.date) ? p.date : '', want: WANT[p && p.want] ? p.want : 'e', done: DONE[p && p.done] ? p.done : '' });
+function load() {
+  try { const d = JSON.parse(localStorage.getItem(KEY)); if (d && Array.isArray(d.people)) return { m: num(d.m), f: num(d.f), km: num(d.km), kf: num(d.kf), people: d.people.slice(0, 60).map(person) }; } catch (e) {}
+  return copyOf(EXAMPLE);
+}
+let data = load();
+
+/* Follow every way the families ahead could choose. Puppies already picked are taken off first. */
+function order(d) {
+  const list = d.people.map((p, i) => ({ ...p, i })).filter(p => p.name.trim() || p.date)
+    .sort((a, b) => (a.date || '9999') < (b.date || '9999') ? -1 : (a.date || '9999') > (b.date || '9999') ? 1 : a.i - b.i);
+  const gone = s => list.filter(p => p.done === s).length;
+  const m0 = d.m - d.km - gone('m'), f0 = d.f - d.kf - gone('f');
+  let states = new Set([`${Math.max(0, m0)},${Math.max(0, f0)}`]), pick = 0;
+  for (const p of list) {
+    p.pick = ++pick;
+    if (p.done) { p.status = DONE[p.done]; continue; }
+    const after = new Set(); let yes = 0, no = 0;
+    for (const s of states) {
+      const [m, f] = s.split(',').map(Number), a = m && p.want !== 'f', b = f && p.want !== 'm';
+      if (a) after.add(`${m - 1},${f}`);
+      if (b) after.add(`${m},${f - 1}`);
+      if (a || b) yes++; else { no++; after.add(s); }
+    }
+    p.status = !no ? 'Yes' : yes ? 'Depends' : 'Not this litter';
+    states = after;
+  }
+  return { list, over: m0 < 0 || f0 < 0 };
+}
+const shown = p => { const n = p.name.trim(), short = n.replace(/^Example:\s*/, ''); return !n ? 'No name' : $('ini').checked && short ? short.split(/\s+/).map(w => [...w][0].toUpperCase() + '.').join(' ') : n; };
+const day = s => s ? new Date(s + 'T12:00:00').toLocaleDateString('en', { year: 'numeric', month: 'short', day: 'numeric' }) : 'No date';
+function nextLine(r) {
+  if (r.over) return 'Check the numbers: more puppies are kept or picked than were born.';
+  if (!r.list.length) return 'Add a family to see the order.';
+  const n = r.list.find(p => !p.done && p.status === 'Yes');
+  return n ? `Next to pick: ${shown(n)} (${WANT[n.want].toLowerCase()})` : r.list.some(p => !p.done) ? 'No puppy is left for the families still waiting.' : 'Everyone on the list has had their turn.';
+}
+function show() {
+  const r = order(data), body = $('out'), line = nextLine(r), next = r.over ? null : r.list.find(p => !p.done && p.status === 'Yes');
+  $('next').textContent = line; body.textContent = ''; $('msg').textContent = '';
+  for (const p of r.list) {
+    const tr = body.insertRow(); if (p === next) tr.className = 'next';
+    for (const t of [p.pick, shown(p), day(p.date), WANT[p.want], r.over && !p.done ? 'Check numbers' : p.status]) tr.insertCell().textContent = t;
+  }
+  try { localStorage.setItem(KEY, JSON.stringify(data)); } catch (e) {}
+}
+function field(text, node) { const l = document.createElement('label'); l.append(text, node); return l; }
+function choice(map, value, set) { const s = document.createElement('select'); for (const k in map) s.append(new Option(map[k], k)); s.value = value; s.onchange = () => { set(s.value); show(); }; return s; }
+function input(type, value, set) { const n = document.createElement('input'); n.type = type; n.value = value; if (type === 'text') { n.maxLength = 60; n.autocomplete = 'off'; } n.oninput = () => { set(n.value); show(); }; return n; }
+function form() {
+  for (const k of ['m', 'f', 'km', 'kf']) $(k).value = data[k];
+  $('people').textContent = '';
+  data.people.forEach((p, i) => {
+    const row = document.createElement('div'); row.className = 'person';
+    const x = document.createElement('button'); x.type = 'button'; x.className = 'quiet'; x.textContent = 'Remove'; x.setAttribute('aria-label', `Remove ${p.name || 'family ' + (i + 1)}`);
+    x.onclick = () => { data.people.splice(i, 1); form(); $('add').focus(); };
+    row.append(field('Family name', input('text', p.name, v => p.name = v)), field('Deposit date', input('date', p.date, v => p.date = v)),
+      field('Wants', choice(WANT, p.want, v => p.want = v)), field('Pick day', choice(DONE, p.done, v => p.done = v)), x);
+    $('people').append(row);
+  });
+  $('add').disabled = data.people.length >= 60;
+  show();
+}
+for (const k of ['m', 'f', 'km', 'kf']) { $(k).oninput = () => { data[k] = num($(k).value); if ($(k).value !== '' && Number($(k).value) !== data[k]) $(k).value = data[k]; show(); }; $(k).onblur = () => $(k).value = data[k]; }
+$('add').onclick = () => { data.people.push(person({})); form(); $('people').lastChild.querySelector('input').focus(); };
+const typed = () => JSON.stringify(data) !== JSON.stringify(EXAMPLE) && (data.m + data.f + data.km + data.kf > 0 || data.people.some(p => p.name || p.date));
+$('empty').onclick = () => { if (typed() && !confirm('Clear the list? This cannot be undone.')) return; data = { m: 0, f: 0, km: 0, kf: 0, people: [person({})] }; form(); };
+$('example').onclick = () => { if (typed() && !confirm('Replace your list with the example?')) return; data = copyOf(EXAMPLE); form(); };
+$('ini').onchange = show;
+$('print').onclick = () => print();
+$('copy').onclick = async () => {
+  const r = order(data), text = [nextLine(r), ...r.list.map(p => `${p.pick}. ${shown(p)}, ${day(p.date)}, ${WANT[p.want].toLowerCase()}: ${r.over && !p.done ? 'check numbers' : p.status}`)].join('\n');
+  try { await navigator.clipboard.writeText(text); $('msg').textContent = 'Copied.'; } catch (e) { $('msg').textContent = 'Could not copy here. Use Print instead.'; }
+};
+form();
+</script>
+<script src="/site.js" defer></script>
+</body>
+</html>
