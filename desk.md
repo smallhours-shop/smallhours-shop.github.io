@@ -7,6 +7,7 @@ Update this file whenever products, prices or terms change. The live chat reads 
 - ขั้นตอน: เล่าว่าขายอะไร ตอนนี้จดยังไง อยากเห็นอะไร → เราทำแบบร่างให้ดูเป็นภาพก่อน → พอใจแล้วค่อยจ่าย → ได้ไฟล์ .xlsx แก้ได้ 1 รอบ
 - จ่ายผ่านลิงก์ที่เราส่งให้ในแชต จ่ายแล้วดาวน์โหลดไฟล์ได้ทันที
 - ไม่ต้องส่งชื่อ เบอร์ หรือที่อยู่ลูกค้าของร้าน ใช้ข้อมูลสมมติได้
+- ตัวอย่างชีตคิวรับเค้ก (ข้อมูลสมมติ): https://smallhours-shop.github.io/samples/cake-queue.png
 
 ## Dog Litter Record Kit (English, spreadsheets and PDF)
 Blank record-keeping templates for small dog breeders. Pay by link, download at once.
