@@ -50,5 +50,6 @@ t.onkeydown=e=>{if(e.key==='Enter'&&!e.shiftKey&&!e.isComposing){e.preventDefaul
 let last=Date.now(),n=0;t.addEventListener('input',()=>last=Date.now());
 draw([]);load();setInterval(()=>{n++;if(Date.now()-last<15*60000||n%12===0)load()},8000);
 </script>
+<script src="/site.js" defer></script>
 </body>
 </html>
