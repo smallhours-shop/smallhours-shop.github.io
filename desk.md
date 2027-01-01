@@ -10,6 +10,11 @@ Update this file whenever products, prices or terms change. The live chat reads 
 - ไม่ต้องส่งชื่อ เบอร์ หรือที่อยู่ลูกค้าของร้าน ใช้ข้อมูลสมมติได้
 - ตัวอย่างชีตคิวรับเค้ก (ข้อมูลสมมติ): https://smallhours-shop.github.io/samples/cake-queue.png
 
+## Custom spreadsheets (customers writing in English)
+- For shops that take orders or bookings by chat. From 500 THB (orders and unpaid balances), 900 THB with a daily summary.
+- Tell us what you sell, how you record orders now and what you want to see. We show a draft as a picture first; you pay only once you are happy with it. One round of changes is included.
+- Payment is by a Gumroad link we send in the conversation. It shows the price in US dollars (your bank's rate applies). Download the .xlsx right after paying. No direct bank transfer.
+
 ## ชีตคิวรับเค้กสำเร็จรูป (ภาษาไทย)
 - ไฟล์ Excel .xlsx ชีตเปล่า: วันรับ เวลารับ ชื่อเค้ก ราคา มัดจำ ยอดค้าง (คิดให้เอง) สถานะ (เปลี่ยนสี) รวมยอดค้างและคิวที่ยังไม่รับ จดได้ 500 รายการ
 - $5.99 (ประมาณ 200 บาท) จ่ายแล้วดาวน์โหลดทันที https://deertreetpp.gumroad.com/l/gttbr
