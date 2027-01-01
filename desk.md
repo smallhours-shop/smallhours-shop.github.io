@@ -10,6 +10,13 @@ Update this file whenever products, prices or terms change. The live chat reads 
 - ไม่ต้องส่งชื่อ เบอร์ หรือที่อยู่ลูกค้าของร้าน ใช้ข้อมูลสมมติได้
 - ตัวอย่างชีตคิวรับเค้ก (ข้อมูลสมมติ): https://smallhours-shop.github.io/samples/cake-queue.png
 
+## ชีตคิวรับเค้กสำเร็จรูป (ภาษาไทย)
+- ไฟล์ Excel .xlsx ชีตเปล่า: วันรับ เวลารับ ชื่อเค้ก ราคา มัดจำ ยอดค้าง (คิดให้เอง) สถานะ (เปลี่ยนสี) รวมยอดค้างและคิวที่ยังไม่รับ จดได้ 500 รายการ
+- $5.99 (ประมาณ 200 บาท) จ่ายแล้วดาวน์โหลดทันที https://deertreetpp.gumroad.com/l/gttbr
+- หน้ารายละเอียด: https://smallhours-shop.github.io/cake.html
+- ทำสำหรับ Excel ยังไม่ได้ทดสอบบน Google Sheets หรือแอปอื่น
+- อยากได้ช่องต่างจากนี้ = งานทำตามร้าน เริ่ม 500 บาท
+
 ## Dog Litter Record Kit (English, spreadsheets and PDF)
 Blank record-keeping templates for small dog breeders. Pay by link, download at once.
 - Puppy weight tracker $6.99 https://deertreetpp.gumroad.com/l/ctmrpt
