@@ -24,8 +24,8 @@ small{padding:0 20px 14px;color:#5c6664;font-size:14px}
 <main>
 <header>Small Hours Studio</header>
 <div id="log" aria-live="polite"></div>
-<form id="f"><textarea id="t" maxlength="2000" required aria-label="ข้อความ" placeholder="พิมพ์ข้อความ / Type a message"></textarea><button id="b">ส่ง</button></form>
-<small>กลับมาเปิดหน้านี้ในเครื่องเดิมเพื่ออ่านคำตอบได้ เราเก็บข้อความไว้ไม่เกิน 60 วัน กรุณาอย่าส่งข้อมูลส่วนตัวของลูกค้าคุณ</small>
+<form id="f"><textarea id="t" maxlength="2000" required aria-label="ข้อความ" placeholder="พิมพ์ข้อความ / Type a message"></textarea><button id="b">ส่ง / Send</button></form>
+<small>กลับมาเปิดหน้านี้ในเครื่องเดิมเพื่ออ่านคำตอบได้ เราเก็บข้อความไว้ไม่เกิน 60 วัน กรุณาอย่าส่งข้อมูลส่วนตัวของลูกค้าคุณ<br>Reopen this page on the same device to read replies. Messages are kept for up to 60 days. Please do not send personal data about your customers.</small>
 </main>
 <script>
 const API='https://desk.deertreetppppp-f7f.workers.dev',log=document.getElementById('log'),t=document.getElementById('t'),b=document.getElementById('b');
@@ -45,7 +45,7 @@ document.getElementById('f').onsubmit=async e=>{e.preventDefault();const text=t.
     if(!r.ok)throw 0;const d=await r.json();chat=d.chat;localStorage.setItem('chat',chat);draw(d.messages)}
   catch{draw(prev);t.value=text;alertLine()}
   b.disabled=false;t.focus()};
-function alertLine(){const p=document.createElement('p');p.className='shop';p.textContent='ส่งไม่สำเร็จ ลองกดส่งอีกครั้งนะคะ';log.append(p);log.scrollTop=log.scrollHeight}
+function alertLine(){const p=document.createElement('p');p.className='shop';p.textContent='ส่งไม่สำเร็จ ลองกดส่งอีกครั้งนะคะ / Not sent, please try again.';log.append(p);log.scrollTop=log.scrollHeight}
 t.onkeydown=e=>{if(e.key==='Enter'&&!e.shiftKey&&!e.isComposing){e.preventDefault();document.getElementById('f').requestSubmit()}};
 let last=Date.now(),n=0;t.addEventListener('input',()=>last=Date.now());
 draw([]);load();setInterval(()=>{n++;if(Date.now()-last<15*60000||n%12===0)load()},8000);
