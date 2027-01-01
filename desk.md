@@ -22,6 +22,12 @@ Update this file whenever products, prices or terms change. The live chat reads 
 - ทำสำหรับ Excel ยังไม่ได้ทดสอบบน Google Sheets หรือแอปอื่น
 - อยากได้ช่องต่างจากนี้ = งานทำตามร้าน เริ่ม 500 บาท
 
+## Cake Order Tracker (English, ready-made)
+- Blank Excel .xlsx: pickup date and time, order, price, deposit, balance due (automatic), status with colours, totals at the top, 500 rows, $ amounts.
+- $5.99, instant download https://deertreetpp.gumroad.com/l/hzyfuv
+- Page: https://smallhours-shop.github.io/cake-order-tracker.html
+- Made for Microsoft Excel, not tested in other apps.
+
 ## Dog Litter Record Kit (English, spreadsheets and PDF)
 Blank record-keeping templates for small dog breeders. Pay by link, download at once.
 - Puppy weight tracker $6.99 https://deertreetpp.gumroad.com/l/ctmrpt
