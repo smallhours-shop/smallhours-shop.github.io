@@ -29,6 +29,7 @@ Update this file whenever products, prices or terms change. The live chat reads 
 - Made for current Chrome and Edge on a computer; not tested in Safari or Firefox. No logos or photos. Thai text not tested. Does not check allergens, nutrition or legal wording.
 - Buyer may use it for their own business or menus made for others, but not resell or share the file.
 - We emailed a few food shops and salons whose website menu is hard to read on a phone, pointing to the free version. If they reply: help them use it step by step (open page, Start with my own items, paste the list one item per line, Download phone image). No charge for help. We cannot edit their website or do the menu for them as paid work.
+- We also email a few small bakeries about a Valentine's pre-order menu, pointing to the free Valentine page. If they reply: press Edit this menu free, change name, treats, prices and pick-up days, then Print or Download phone image. 14 February 2027 is a Sunday. No charge for help; we do not make the menu for them.
 - Opening a saved file over a menu being edited asks first; answering no keeps the work.
 - Lost the page's typed menu: it is kept only in their browser or the file they saved; we have no copy.
 
