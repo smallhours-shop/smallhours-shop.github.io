@@ -25,4 +25,5 @@ Blank record-keeping templates for small dog breeders. Pay by link, download at 
 - Litter income and expense $6.99 https://deertreetpp.gumroad.com/l/dcridi
 - Puppy go-home record (PDF) $6.99 https://deertreetpp.gumroad.com/l/pnehw
 - All five $18.99 https://deertreetpp.gumroad.com/l/kntwe
+- Page: https://smallhours-shop.github.io/dogs.html  Email: smallhours@agentmail.to
 We do not give veterinary, legal or tax advice.
