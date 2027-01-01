@@ -23,7 +23,7 @@ Update this file whenever products, prices or terms change. The live chat reads 
 - อยากได้ช่องต่างจากนี้ = งานทำตามร้าน เริ่ม 500 บาท
 
 ## Cake Order Tracker (English, ready-made)
-- Blank Excel .xlsx: pickup date and time, order, price, deposit, balance due (automatic), status with colours, totals at the top, 500 rows, $ amounts.
+- Blank Excel .xlsx: pickup date and time, order, price, deposit, balance due (automatic), a pay-balance-by date (N days before pickup, red when passed), status with colours, totals at the top, 500 rows, $ amounts.
 - $5.99, instant download https://deertreetpp.gumroad.com/l/hzyfuv
 - Page: https://smallhours-shop.github.io/cake-order-tracker.html
 - Made for Microsoft Excel, not tested in other apps.
