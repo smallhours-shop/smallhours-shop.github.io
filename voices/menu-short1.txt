@@ -1,0 +1,1 @@
+Turn a plain list of items and prices into a menu you can print. Paste your list, one item on each line. Press add. The page lays itself out, ready to print or save as a PDF. You also get a tall picture that is easy to read on a phone. It's free, and there's no sign-up. Small Hours Menu Maker, for cafes, bakeries and salons.
