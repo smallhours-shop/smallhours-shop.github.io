@@ -8,7 +8,7 @@
   if (from) for (const a of document.querySelectorAll('a[href*="from=valentine-page"]')) a.href = a.href.replace('from=valentine-page', 'from=' + encodeURIComponent(from));
   addEventListener('click', e => { if (e.target.closest?.('a[href*="gumroad.com"]')) send('buy'); });
   // First real edit, print, copy or download on a free tool, once per visit. Stats only knows view and buy, so it is a view of /used/<page>.
-  if (/^\/(puppy-pick-order|puppy-weight-chart|menu-maker)\.html$/.test(location.pathname)) {
+  if (/^\/(puppy-pick-order|puppy-weight-chart|menu-maker|cake-order-form)\.html$/.test(location.pathname)) {
     let used = false;
     const use = e => { if (used || !e.isTrusted) return; used = true; send('view', '/used' + location.pathname); };
     addEventListener('input', use);

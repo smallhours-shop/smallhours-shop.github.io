@@ -19,6 +19,7 @@ Update this file whenever products, prices or terms change. The live chat reads 
 - $5.99, instant download https://deertreetpp.gumroad.com/l/hzyfuv
 - Page: https://smallhours-shop.github.io/cake-order-tracker.html
 - Made for Microsoft Excel, not tested in other apps.
+- Free printable cake order form (one page per order, for pen and paper; baker can add name, contact, own terms, and switch delivery, tiers, allergies, sketch space, signature on or off; US Letter or A4, or blank PDF): https://smallhours-shop.github.io/cake-order-form.html . Not a contract, customers cannot fill it in online, no logo upload. To save a version with their name: Print my form, then "Save as PDF". It does not add up money; the $5.99 tracker does.
 
 ## Menu Maker (English, ready-made tool)
 - One HTML file that opens in the browser and works without internet or an account. Type or paste items and prices, pick a style, print or save a PDF, or download an image laid out for phones.
