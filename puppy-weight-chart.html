@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free Printable Puppy Weight Chart for a Litter, by Collar Color</title>
+<meta name="description" content="Free printable puppy weight chart for a whole litter. Choose the number of puppies, collar colors, ounces or grams, once or twice a day, then print or download the PDF. No sign-up.">
+<link rel="canonical" href="https://smallhours-shop.github.io/puppy-weight-chart.html">
+<meta property="og:title" content="Free printable puppy weight chart for a litter">
+<meta property="og:description" content="One column per collar color, one row per weighing. Print it or download the PDF.">
+<meta property="og:image" content="https://smallhours-shop.github.io/samples/puppy-weight-chart.png">
+<meta property="og:url" content="https://smallhours-shop.github.io/puppy-weight-chart.html">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f7f4ec;color:#1d2b2a;font:17px/1.55 system-ui,sans-serif}
+main{max-width:980px;margin:0 auto;padding:36px 18px 64px}
+h1{font-size:32px;line-height:1.2;margin:0 0 10px} h2{color:#1f6f6d;margin:34px 0 10px}
+a{color:#1f6f6d}
+button,.btn{font:inherit;font-weight:700;background:#1f6f6d;color:#fff;border:1px solid #1f6f6d;border-radius:10px;padding:10px 18px;text-decoration:none;display:inline-block;cursor:pointer}
+.quiet{background:#fff;color:#1f6f6d}
+:focus-visible{outline:3px solid #c8641e;outline-offset:2px}
+label{display:block;font-size:14px}
+input,select{font:inherit;width:100%;min-height:42px;padding:6px 8px;border:1px solid #8ba09c;border-radius:8px;background:#fff;color:inherit;min-width:0}
+.opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
+#names{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:10px}
+.tools{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0}
+.note{font-size:15px;color:#46585a}
+.box{background:#fff;border-radius:12px;padding:18px 20px;margin-top:34px}
+.view{overflow-x:auto}
+#sheets{container-type:inline-size;min-width:560px}
+.sheet{--u:.926cqw;width:100%;padding:4cqw;background:#fff;color:#111;margin:0 0 16px;border:1px solid #d6d0bf}
+.in{height:calc(var(--h)*var(--u));display:flex;flex-direction:column;font-size:calc(1.5*var(--u));line-height:1.2}
+.top{display:flex;justify-content:space-between;align-items:baseline;font-weight:700;font-size:calc(2.6*var(--u))}
+.top span{font-weight:400;font-size:calc(1.4*var(--u))}
+.lines{display:grid;grid-template-columns:2.3fr 1fr 1fr 1.1fr;gap:calc(1.5*var(--u));margin:calc(1.5*var(--u)) 0}
+.lines div{border-bottom:1px solid #555;height:calc(2.7*var(--u));display:flex;align-items:flex-end;gap:calc(.6*var(--u));white-space:nowrap;overflow:hidden}
+.lines b{font-size:calc(1.3*var(--u))}
+.sheet table{width:100%;flex:1;border-collapse:collapse;table-layout:fixed}
+.sheet th,.sheet td{border:1px solid #777;padding:0 calc(.3*var(--u));text-align:center;overflow:hidden}
+.sheet thead th{height:calc(6*var(--u));overflow-wrap:anywhere;font-size:calc(1.25*var(--u))}
+.sheet th:first-child{width:calc(var(--first)*var(--u));text-align:left;padding-left:calc(.7*var(--u));white-space:nowrap}
+.dot{display:block;width:calc(1.9*var(--u));height:calc(1.9*var(--u));border-radius:50%;border:1px solid #555;margin:0 auto calc(.4*var(--u));print-color-adjust:exact;-webkit-print-color-adjust:exact}
+tbody tr:nth-child(even){background:#f1f1ee;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+.foot{display:flex;justify-content:space-between;margin-top:calc(1*var(--u));font-size:calc(1.1*var(--u));color:#444}
+@media print{
+body{background:#fff}main{max-width:none;padding:0}main>*:not(#sheets){display:none}main>.view{display:block!important;overflow:visible}
+.view>*:not(#sheets){display:none}#sheets{container-type:normal;min-width:0}
+.sheet{--u:var(--pu);width:calc(100*var(--pu));padding:0;border:0;margin:0;break-after:page;break-inside:avoid}.sheet:last-child{break-after:auto}
+}
+</style>
+<style id="page"></style>
+</head>
+<body>
+<main>
+<h1>Free printable puppy weight chart</h1>
+<p>One chart for the whole litter: a column for each collar color, a row for each weighing. Set it up for your litter and print, or take the ready-made PDF. No sign-up.</p>
+<div class="tools"><button type="button" id="print">Print my chart</button><a class="btn quiet pdf" href="/samples/puppy-weight-chart-letter.pdf" download>Ready-made PDF, US Letter</a><a class="btn quiet pdf" href="/samples/puppy-weight-chart-a4.pdf" download>Ready-made PDF, A4</a></div>
+<p class="note">The ready-made PDF has 8 puppies, one weighing a day for 4 weeks, on 2 pages (Letter in ounces, A4 in grams). On a phone, the PDF is the easier choice.</p>
+<h2>Set up your chart</h2>
+<div class="opts">
+<label>Puppies<select id="n"></select></label>
+<label>Weighings<select id="plan"><option value="d2">Once a day, 2 weeks</option><option value="d4">Once a day, 4 weeks</option><option value="t1">Twice a day, 1 week</option><option value="t2">Twice a day, 2 weeks</option><option value="w8">Once a week, 8 weeks</option></select></label>
+<label>Weigh in<select id="unit"><option value="oz">Ounces (oz)</option><option value="g">Grams (g)</option><option value="lb">Pounds and ounces</option><option value="kg">Kilograms (kg)</option></select></label>
+<label>Paper<select id="paper"><option value="letter">US Letter</option><option value="a4">A4</option></select></label>
+<label>Litter name (optional)<input id="litter" maxlength="30"></label>
+<label>Date born (optional)<input id="born" type="date"></label>
+</div>
+<h2>Collar colors or names</h2>
+<div id="names"></div>
+<div class="tools"><button type="button" class="quiet" id="blank">Leave names blank</button><button type="button" class="quiet" id="colors">Use collar colors</button></div>
+<h2>Your chart</h2>
+<p class="note">On a small screen, swipe the chart sideways to see every column.</p>
+<div class="view"><div id="sheets"></div></div>
+<div class="box">
+<h2 style="margin-top:0">Want the growth curve drawn for you?</h2>
+<p>The Puppy Weight Tracker is a spreadsheet: type each weight once and it charts the litter for you. One weight per puppy per day for 8 weeks, in grams or ounces, up to 14 puppies. $6.99, one-time download (.xlsx and a how-to PDF in a zip). Tested in LibreOffice Calc only, so the layout may differ in Excel or Google Sheets.</p>
+<a class="btn" href="https://deertreetpp.gumroad.com/l/ctmrpt">See the tracker on Gumroad</a>
+<p class="note"><a href="/puppy-pick-order.html">Free puppy pick order list</a> · <a href="/dogs.html">Other record sheets for breeders</a></p>
+</div>
+<h2>Questions</h2>
+<p><b>Can I print copies for other breeders or puppy buyers?</b> Yes, as many as you like. Please don't sell the chart. A small web address is printed at the foot.</p>
+<p><b>Does it say what a puppy should weigh?</b> No. It is a record sheet and gives no target weights or health advice. Ask your vet what to expect for your breed, and call them if a puppy worries you.</p>
+<p><b>Where is what I type kept?</b> Only in this browser.</p>
+<p>Anything else? <a href="/chat.html">Chat with us</a> or email <a href="mailto:smallhours@agentmail.to">smallhours@agentmail.to</a></p>
+</main>
+<script>
+'use strict';
+const $ = id => document.getElementById(id), KEY = 'smallhours-weight-chart';
+const COLORS = [['Red','#d32f2f'],['Blue','#1e56b0'],['Green','#2e8b3d'],['Yellow','#ffd92e'],['Orange','#f5821f'],['Purple','#7b3fa0'],['Pink','#f48fb5'],['Black','#111'],['White','#fff'],['Gray','#999'],['Brown','#7a4b2a'],['Teal','#15908c'],['Light blue','#8ccbf0'],['Lime','#a8d83a']];
+const HEX = Object.fromEntries(COLORS.map(([n, h]) => [n.toLowerCase(), h])); HEX.grey = HEX.gray;
+const PAPER = { letter: ['letter', '.1in', 74], a4: ['A4', '2.716mm', 67] };
+const PLANS = { d2: [14, 1], d4: [28, 1], t1: [7, 2], t2: [14, 2], w8: [8, 0] };
+const UNIT = { oz: 'ounces (oz)', g: 'grams (g)', lb: 'pounds and ounces', kg: 'kilograms (kg)' };
+const IDS = ['n', 'plan', 'unit', 'paper', 'litter', 'born'];
+let names = COLORS.map(c => c[0]);
+const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+for (let i = 1; i <= 14; i++) $('n').append(new Option(i, i));
+$('n').value = 8; $('plan').value = 'd4';
+if (/^(?!en-(US|CA))/.test(navigator.language || 'en-US')) { $('paper').value = 'a4'; $('unit').value = 'g'; }
+try {
+  const s = JSON.parse(localStorage.getItem(KEY));
+  if (s) { for (const id of IDS) { const old = $(id).value; $(id).value = String(s[id] ?? old); if ($(id).tagName === 'SELECT' && !$(id).value) $(id).value = old; }
+    if (Array.isArray(s.names)) names = names.map((n, i) => typeof s.names[i] === 'string' ? s.names[i].slice(0, 24) : n); }
+} catch (e) {}
+function fields() {
+  $('names').replaceChildren(...names.slice(0, +$('n').value).map((v, i) => {
+    const l = el('label', '', `Puppy ${i + 1}`), x = el('input'); x.maxLength = 24; x.value = v;
+    x.addEventListener('input', () => { names[i] = x.value; draw(); }); l.append(x); return l; }));
+}
+function rows() {
+  const [count, per] = PLANS[$('plan').value], born = $('born').value, out = [];
+  const date = d => { if (!born) return ''; const t = new Date(born + 'T12:00:00'); t.setDate(t.getDate() + d); return isNaN(t) ? '' : ', ' + t.toLocaleDateString('en-US', { month: 'short', day: 'numeric' }); };
+  out.push('Birth' + date(0));
+  for (let i = 1; i <= count; i++) {
+    if (!per) out.push(`Week ${i}` + date(i * 7));
+    else if (per === 1) out.push(`Day ${i}` + date(i));
+    else out.push(`Day ${i} AM` + date(i), `Day ${i} PM`);
+  }
+  return out;
+}
+function draw() {
+  const [size, pu, h] = PAPER[$('paper').value], n = +$('n').value, all = rows(), per = 15, pages = [];
+  // The birth row sits with the first page; later pages hold 14 rows.
+  pages.push(all.slice(0, per)); for (let i = per; i < all.length; i += 14) pages.push(all.slice(i, i + 14));
+  $('page').textContent = `@page{size:${size} landscape;margin:.5in}`;
+  $('sheets').replaceChildren(...pages.map((list, p) => {
+    const s = el('section', 'sheet'), b = el('div', 'in'); s.style.setProperty('--h', h); s.style.setProperty('--pu', pu); s.style.setProperty('--first', $('born').value ? 15 : 11);
+    const top = el('div', 'top', 'Puppy weight chart'); top.append(el('span', '', `Weights in ${UNIT[$('unit').value]}${pages.length > 1 ? ` · Page ${p + 1} of ${pages.length}` : ''}`));
+    const lines = el('div', 'lines'), bd = $('born').value && new Date($('born').value + 'T12:00:00');
+    for (const [k, v] of [['Litter', $('litter').value], ['Dam', ''], ['Sire', ''], ['Born', bd && !isNaN(bd) ? bd.toLocaleDateString('en-US', { year: 'numeric', month: 'short', day: 'numeric' }) : '']]) { const d = el('div'); d.append(el('b', '', k), el('span', '', v)); lines.append(d); }
+    const t = el('table'), hr = el('tr'), th = el('thead'), tb = el('tbody'); hr.append(el('th', '', 'Weighing'));
+    for (const name of names.slice(0, n)) { const c = el('th'), key = name.trim().toLowerCase(), hex = Object.hasOwn(HEX, key) && HEX[key]; if (hex) { const dot = el('span', 'dot'); dot.style.background = hex; c.append(dot); } c.append(name); hr.append(c); }
+    for (const r of list) { const tr = el('tr'); tr.append(el('th', '', r)); for (let i = 0; i < n; i++) tr.append(el('td')); tb.append(tr); }
+    th.append(hr); t.append(th, tb);
+    const f = el('div', 'foot'); f.append(el('span', '', 'Notes:'), el('span', '', 'smallhours-shop.github.io/puppy-weight-chart.html'));
+    b.append(top, lines, t, f); s.append(b); return s;
+  }));
+  try { localStorage.setItem(KEY, JSON.stringify({ ...Object.fromEntries(IDS.map(i => [i, $(i).value])), names })); } catch (e) {}
+}
+for (const id of IDS) $(id).addEventListener('input', () => { if (id === 'n') fields(); draw(); });
+const keep = () => names.slice(0, +$('n').value).some(x => x.trim() && !Object.hasOwn(HEX, x.trim().toLowerCase())) && !confirm('Replace the names you typed?');
+$('blank').onclick = () => { if (keep()) return; names = names.map(() => ''); fields(); draw(); };
+$('colors').onclick = () => { if (keep()) return; names = COLORS.map(c => c[0]); fields(); draw(); };
+$('print').onclick = () => print();
+fields(); draw();
+</script>
+<script src="/site.js" defer></script>
+</body>
+</html>
